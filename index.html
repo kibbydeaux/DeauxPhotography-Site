@@ -26,18 +26,36 @@ a{color:#6E2D69}a:hover{color:#4F1F4B}
 .nav:hover{color:var(--accent)}.nav:hover::after{left:0;right:.22em}
 .nav:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 @media (prefers-reduced-motion:no-preference){.nav,.nav::after{transition:color .2s,left .25s,right .25s}}
+@media (max-width:640px){
+.topnav{justify-content:center!important;gap:12px!important;padding:14px 20px 18px!important}
+.navlinks{width:100%;justify-content:center!important;gap:12px!important}
+.navlinks .nav{font-size:12px!important;letter-spacing:.16em!important}
+.navlinks .btn{flex:1 1 100%;text-align:center;margin-left:0!important}
+.h1{font-size:60px!important}
+.h2{font-size:40px!important}
+.sec{padding:64px 20px!important;gap:36px!important}
+.btnrow a{flex:1 1 100%;text-align:center}
+.pgrid{display:grid!important;grid-template-columns:1fr 1fr;gap:12px!important}
+.pcol{display:contents!important}
+.pcol>*{aspect-ratio:4/5!important;width:100%!important}
+.aboutpic{max-width:300px;margin:0 auto}
+.contact{padding:48px 32px!important;gap:28px!important}
+.contact>div:last-child{align-items:center;text-align:center}
+.contact a:not(.btn){font-size:15px!important;gap:10px!important}
+.clogo{width:200px!important;height:259px!important}
+}
 </style>
 </head>
 <body>
 <div style="--accent: #6E2D69; background: #ECEAE8; color: #2A2438; font-family: Poppins, sans-serif; font-weight: 300; min-height: 100vh">
 
 <header style="border-bottom: 1px solid rgba(110,45,105,.25)">
-<nav style="max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<nav class="topnav" style="max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
 <a href="#top" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #2A2438">
 <img src="assets/logo-monogram.png" alt="Deaux Photography monogram" style="width: 56px; height: 55px">
 <span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: Cinzel, serif; font-size: 22px; letter-spacing: .14em; color: #6E2D69">DEAUX</span><span class="lbl" style="font-size: 10px; letter-spacing: .38em; color: #5A5D66">Photography</span></span>
 </a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px">
+<div class="navlinks" style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px">
 <a class="nav" href="#work">Portfolio</a>
 <span aria-hidden="true" style="width: 5px; height: 5px; border: 1px solid #6E2D69; transform: rotate(45deg); opacity: .7"></span>
 <a class="nav" href="#about">About</a>
@@ -49,13 +67,13 @@ a{color:#6E2D69}a:hover{color:#4F1F4B}
 </header>
 
 <section id="top">
-<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px 104px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 88px 32px 104px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
 <div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 26px">
 <p class="lbl" style="margin: 0; color: #5A5D66">Portraits · Milestones · Community</p>
-<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 92px; line-height: .98">Your story.<br><span style="font-style: italic; color: #6E2D69">Our lens.</span></h1>
+<h1 class="h1" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 92px; line-height: .98">Your story.<br><span style="font-style: italic; color: #6E2D69">Our lens.</span></h1>
 <div aria-hidden="true" style="display: flex; align-items: center; gap: 12px; width: 240px"><span style="flex: 1; height: 1px; background: #9A9DA5"></span><svg width="14" height="14" viewBox="0 0 24 24" style="fill: #6E2D69"><path d="M12 0C13 9 15 11 24 12C15 13 13 15 12 24C11 15 9 13 0 12C9 11 11 9 12 0Z"></path></svg><span style="flex: 1; height: 1px; background: #9A9DA5"></span></div>
 <p style="margin: 0; font-size: 18px; line-height: 1.75; color: #4E4A5A; max-width: 470px">Portraits, milestones and community events, photographed with warmth — and with room in the frame for everyone to be seen and celebrated.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: 6px">
+<div class="btnrow" style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: 6px">
 <a class="btn" href="#work">View the portfolio</a>
 <a class="btn2" href="tel:+13463318068">(346) 331-8068</a>
 </div>
@@ -75,24 +93,24 @@ a{color:#6E2D69}a:hover{color:#4F1F4B}
 
 <section id="work" style="position: relative; border-top: 1px solid rgba(110,45,105,.25); background: #E4E1E0">
 <div aria-hidden="true" style="position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); padding: 0 14px; background: linear-gradient(to bottom, #ECEAE8 50%, #E4E1E0 50%); line-height: 0"><svg width="220" height="36" viewBox="0 0 220 36" fill="none"><defs><linearGradient id="og0l" gradientUnits="userSpaceOnUse" x1="16" x2="86"><stop offset="0" stop-color="#9A9DA5" stop-opacity="0"></stop><stop offset="1" stop-color="#8E9199"></stop></linearGradient><linearGradient id="og0r" gradientUnits="userSpaceOnUse" x1="204" x2="134"><stop offset="0" stop-color="#9A9DA5" stop-opacity="0"></stop><stop offset="1" stop-color="#8E9199"></stop></linearGradient></defs><g stroke-width="1" stroke-linecap="round"><line x1="52" y1="12" x2="84" y2="12" stroke="url(#og0l)"></line><line x1="136" y1="12" x2="168" y2="12" stroke="url(#og0r)"></line><line x1="20" y1="18" x2="82" y2="18" stroke="url(#og0l)"></line><line x1="138" y1="18" x2="200" y2="18" stroke="url(#og0r)"></line><line x1="52" y1="24" x2="84" y2="24" stroke="url(#og0l)"></line><line x1="136" y1="24" x2="168" y2="24" stroke="url(#og0r)"></line></g><circle cx="88" cy="18" r="1.6" style="fill: #6E2D69"></circle><circle cx="132" cy="18" r="1.6" style="fill: #6E2D69"></circle><path d="M110 1L127 18L110 35L93 18Z" stroke="#9A9DA5" stroke-width="1"></path><path d="M110 6L122 18L110 30L98 18Z" stroke-width="1.25" style="stroke: #6E2D69"></path><path transform="translate(104 12) scale(.5)" d="M12 0C13 9 15 11 24 12C15 13 13 15 12 24C11 15 9 13 0 12C9 11 11 9 12 0Z" style="fill: #6E2D69"></path></svg></div>
-<div style="max-width: 1200px; margin: 0 auto; padding: 100px 32px; display: flex; flex-direction: column; gap: 52px">
+<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 100px 32px; display: flex; flex-direction: column; gap: 52px">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 14px">
 <p class="lbl" style="margin: 0; color: #5A5D66">Portfolio</p>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 56px">Stories we've told</h2>
+<h2 class="h2" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 56px">Stories we've told</h2>
 </div>
 <a class="lbl" href="#work" style="text-decoration: none">See all galleries →</a>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
-<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 24px">
+<div class="pgrid" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<div class="pcol" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 24px">
 <div role="img" aria-label="Portfolio photo placeholder" style="width: 100%; aspect-ratio: 3 / 4; border-radius: 999px 999px 0 0; background: #DCD8D8; display: flex; align-items: center; justify-content: center; color: #5A5566; font-size: 14px">Portfolio photo</div>
 <div role="img" aria-label="Portfolio photo placeholder" style="width: 100%; aspect-ratio: 4 / 3; background: #DCD8D8; display: flex; align-items: center; justify-content: center; color: #5A5566; font-size: 14px">Portfolio photo</div>
 </div>
-<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 24px; padding-top: 72px">
+<div class="pcol" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 24px; padding-top: 72px">
 <div role="img" aria-label="Portfolio photo placeholder" style="width: 100%; aspect-ratio: 4 / 5; background: #DCD8D8; display: flex; align-items: center; justify-content: center; color: #5A5566; font-size: 14px">Portfolio photo</div>
 <div role="img" aria-label="Portfolio photo placeholder" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 999px 999px 0 0; background: #DCD8D8; display: flex; align-items: center; justify-content: center; color: #5A5566; font-size: 14px">Portfolio photo</div>
 </div>
-<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 24px">
+<div class="pcol" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 24px">
 <div role="img" aria-label="Portfolio photo placeholder" style="width: 100%; aspect-ratio: 4 / 3; background: #DCD8D8; display: flex; align-items: center; justify-content: center; color: #5A5566; font-size: 14px">Portfolio photo</div>
 <div role="img" aria-label="Portfolio photo placeholder" style="width: 100%; aspect-ratio: 3 / 4; border-radius: 999px 999px 0 0; background: #DCD8D8; display: flex; align-items: center; justify-content: center; color: #5A5566; font-size: 14px">Portfolio photo</div>
 </div>
@@ -102,13 +120,13 @@ a{color:#6E2D69}a:hover{color:#4F1F4B}
 
 <section id="about" style="position: relative; border-top: 1px solid rgba(110,45,105,.25)">
 <div aria-hidden="true" style="position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); padding: 0 14px; background: linear-gradient(to bottom, #E4E1E0 50%, #ECEAE8 50%); line-height: 0"><svg width="220" height="36" viewBox="0 0 220 36" fill="none"><defs><linearGradient id="og1l" gradientUnits="userSpaceOnUse" x1="16" x2="86"><stop offset="0" stop-color="#9A9DA5" stop-opacity="0"></stop><stop offset="1" stop-color="#8E9199"></stop></linearGradient><linearGradient id="og1r" gradientUnits="userSpaceOnUse" x1="204" x2="134"><stop offset="0" stop-color="#9A9DA5" stop-opacity="0"></stop><stop offset="1" stop-color="#8E9199"></stop></linearGradient></defs><g stroke-width="1" stroke-linecap="round"><line x1="52" y1="12" x2="84" y2="12" stroke="url(#og1l)"></line><line x1="136" y1="12" x2="168" y2="12" stroke="url(#og1r)"></line><line x1="20" y1="18" x2="82" y2="18" stroke="url(#og1l)"></line><line x1="138" y1="18" x2="200" y2="18" stroke="url(#og1r)"></line><line x1="52" y1="24" x2="84" y2="24" stroke="url(#og1l)"></line><line x1="136" y1="24" x2="168" y2="24" stroke="url(#og1r)"></line></g><circle cx="88" cy="18" r="1.6" style="fill: #6E2D69"></circle><circle cx="132" cy="18" r="1.6" style="fill: #6E2D69"></circle><path d="M110 1L127 18L110 35L93 18Z" stroke="#9A9DA5" stroke-width="1"></path><path d="M110 6L122 18L110 30L98 18Z" stroke-width="1.25" style="stroke: #6E2D69"></path><path transform="translate(104 12) scale(.5)" d="M12 0C13 9 15 11 24 12C15 13 13 15 12 24C11 15 9 13 0 12C9 11 11 9 12 0Z" style="fill: #6E2D69"></path></svg></div>
-<div style="max-width: 1200px; margin: 0 auto; padding: 100px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 72px">
-<div style="flex: 0 1 420px; padding: 12px; border: 1px solid #6E2D69; outline: 1px solid rgba(142,145,153,.6); outline-offset: 8px; box-sizing: border-box">
+<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 100px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 72px">
+<div class="aboutpic" style="flex: 0 1 420px; padding: 12px; border: 1px solid #6E2D69; outline: 1px solid rgba(142,145,153,.6); outline-offset: 8px; box-sizing: border-box">
 <div style="width: 100%; aspect-ratio: 4 / 5; background: #DCD8D8; display: flex; align-items: center; justify-content: center; color: #5A5566; font-size: 14px">Photo of you</div>
 </div>
 <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 22px">
 <p class="lbl" style="margin: 0; color: #5A5D66">About</p>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 56px; line-height: 1.05">Behind the lens</h2>
+<h2 class="h2" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 56px; line-height: 1.05">Behind the lens</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.75; color: #4E4A5A">[A few sentences about you: how you came to photography, why inclusive photography matters to you, and where you're based.]</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.75; color: #4E4A5A">[What clients can expect from a session, from the first conversation to the final gallery.]</p>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 28px; color: #6E2D69">Your story. Our lens.</p>
@@ -118,10 +136,10 @@ a{color:#6E2D69}a:hover{color:#4F1F4B}
 
 <section id="services" style="position: relative; border-top: 1px solid rgba(110,45,105,.25); background: #E4E1E0">
 <div aria-hidden="true" style="position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); padding: 0 14px; background: linear-gradient(to bottom, #ECEAE8 50%, #E4E1E0 50%); line-height: 0"><svg width="220" height="36" viewBox="0 0 220 36" fill="none"><defs><linearGradient id="og2l" gradientUnits="userSpaceOnUse" x1="16" x2="86"><stop offset="0" stop-color="#9A9DA5" stop-opacity="0"></stop><stop offset="1" stop-color="#8E9199"></stop></linearGradient><linearGradient id="og2r" gradientUnits="userSpaceOnUse" x1="204" x2="134"><stop offset="0" stop-color="#9A9DA5" stop-opacity="0"></stop><stop offset="1" stop-color="#8E9199"></stop></linearGradient></defs><g stroke-width="1" stroke-linecap="round"><line x1="52" y1="12" x2="84" y2="12" stroke="url(#og2l)"></line><line x1="136" y1="12" x2="168" y2="12" stroke="url(#og2r)"></line><line x1="20" y1="18" x2="82" y2="18" stroke="url(#og2l)"></line><line x1="138" y1="18" x2="200" y2="18" stroke="url(#og2r)"></line><line x1="52" y1="24" x2="84" y2="24" stroke="url(#og2l)"></line><line x1="136" y1="24" x2="168" y2="24" stroke="url(#og2r)"></line></g><circle cx="88" cy="18" r="1.6" style="fill: #6E2D69"></circle><circle cx="132" cy="18" r="1.6" style="fill: #6E2D69"></circle><path d="M110 1L127 18L110 35L93 18Z" stroke="#9A9DA5" stroke-width="1"></path><path d="M110 6L122 18L110 30L98 18Z" stroke-width="1.25" style="stroke: #6E2D69"></path><path transform="translate(104 12) scale(.5)" d="M12 0C13 9 15 11 24 12C15 13 13 15 12 24C11 15 9 13 0 12C9 11 11 9 12 0Z" style="fill: #6E2D69"></path></svg></div>
-<div style="max-width: 1200px; margin: 0 auto; padding: 100px 32px; display: flex; flex-direction: column; gap: 48px">
+<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 100px 32px; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
 <p class="lbl" style="margin: 0; color: #5A5D66">Sessions starting at $75</p>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 56px">Sessions &amp; pricing</h2>
+<h2 class="h2" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 56px">Sessions &amp; pricing</h2>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #4E4A5A; max-width: 640px">Capturing genuine moments, meaningful connections, and life’s special milestones.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
@@ -177,11 +195,11 @@ a{color:#6E2D69}a:hover{color:#4F1F4B}
 <div style="flex: 1 1 400px; display: flex; flex-direction: column; gap: 18px">
 <div style="display: flex; align-items: center; gap: 12px; padding-bottom: 14px; border-bottom: 1.5px solid #6E2D69"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.5" style="stroke: #6E2D69"><path d="M12 4v16M4 12h16"></path></svg><h3 class="lbl" style="margin: 0; font-size: 14px; color: #6E2D69">Photography add-ons</h3></div>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px">
-<li style="display: flex; align-items: baseline; gap: 10px; font-size: 15px; color: #2A2438"><span>5 additional edited images</span><span aria-hidden="true" style="flex: 1; border-bottom: 1.5px dotted #9A9DA5"></span><span style="font-weight: 400; color: #6E2D69">$25</span></li>
-<li style="display: flex; align-items: baseline; gap: 10px; font-size: 15px; color: #2A2438"><span>10 additional edited images</span><span aria-hidden="true" style="flex: 1; border-bottom: 1.5px dotted #9A9DA5"></span><span style="font-weight: 400; color: #6E2D69">$40</span></li>
-<li style="display: flex; align-items: baseline; gap: 10px; font-size: 15px; color: #2A2438"><span>Extra 30 minutes for a portrait session</span><span aria-hidden="true" style="flex: 1; border-bottom: 1.5px dotted #9A9DA5"></span><span style="font-weight: 400; color: #6E2D69">$35</span></li>
-<li style="display: flex; align-items: baseline; gap: 10px; font-size: 15px; color: #2A2438"><span>Rush editing, when available</span><span aria-hidden="true" style="flex: 1; border-bottom: 1.5px dotted #9A9DA5"></span><span style="font-weight: 400; color: #6E2D69">$35</span></li>
-<li style="display: flex; align-items: baseline; gap: 10px; font-size: 15px; color: #2A2438"><span>Additional travel or photographer</span><span aria-hidden="true" style="flex: 1; border-bottom: 1.5px dotted #9A9DA5"></span><span style="font-weight: 400; color: #6E2D69">Custom quote</span></li>
+<li style="display: flex; align-items: baseline; gap: 10px; font-size: 15px; color: #2A2438"><span>5 additional edited images</span><span aria-hidden="true" style="flex: 1; border-bottom: 1.5px dotted #9A9DA5"></span><span style="font-weight: 400; color: #6E2D69; white-space: nowrap">$25</span></li>
+<li style="display: flex; align-items: baseline; gap: 10px; font-size: 15px; color: #2A2438"><span>10 additional edited images</span><span aria-hidden="true" style="flex: 1; border-bottom: 1.5px dotted #9A9DA5"></span><span style="font-weight: 400; color: #6E2D69; white-space: nowrap">$40</span></li>
+<li style="display: flex; align-items: baseline; gap: 10px; font-size: 15px; color: #2A2438"><span>Extra 30 minutes for a portrait session</span><span aria-hidden="true" style="flex: 1; border-bottom: 1.5px dotted #9A9DA5"></span><span style="font-weight: 400; color: #6E2D69; white-space: nowrap">$35</span></li>
+<li style="display: flex; align-items: baseline; gap: 10px; font-size: 15px; color: #2A2438"><span>Rush editing, when available</span><span aria-hidden="true" style="flex: 1; border-bottom: 1.5px dotted #9A9DA5"></span><span style="font-weight: 400; color: #6E2D69; white-space: nowrap">$35</span></li>
+<li style="display: flex; align-items: baseline; gap: 10px; font-size: 15px; color: #2A2438"><span>Additional travel or photographer</span><span aria-hidden="true" style="flex: 1; border-bottom: 1.5px dotted #9A9DA5"></span><span style="font-weight: 400; color: #6E2D69; white-space: nowrap">Custom quote</span></li>
 </ul>
 </div>
 <div style="flex: 1 1 400px; display: flex; flex-direction: column; gap: 18px">
@@ -209,12 +227,12 @@ a{color:#6E2D69}a:hover{color:#4F1F4B}
 
 <section id="contact" style="position: relative; border-top: 1px solid rgba(110,45,105,.25)">
 <div aria-hidden="true" style="position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); padding: 0 14px; background: linear-gradient(to bottom, #E4E1E0 50%, #ECEAE8 50%); line-height: 0"><svg width="220" height="36" viewBox="0 0 220 36" fill="none"><defs><linearGradient id="og3l" gradientUnits="userSpaceOnUse" x1="16" x2="86"><stop offset="0" stop-color="#9A9DA5" stop-opacity="0"></stop><stop offset="1" stop-color="#8E9199"></stop></linearGradient><linearGradient id="og3r" gradientUnits="userSpaceOnUse" x1="204" x2="134"><stop offset="0" stop-color="#9A9DA5" stop-opacity="0"></stop><stop offset="1" stop-color="#8E9199"></stop></linearGradient></defs><g stroke-width="1" stroke-linecap="round"><line x1="52" y1="12" x2="84" y2="12" stroke="url(#og3l)"></line><line x1="136" y1="12" x2="168" y2="12" stroke="url(#og3r)"></line><line x1="20" y1="18" x2="82" y2="18" stroke="url(#og3l)"></line><line x1="138" y1="18" x2="200" y2="18" stroke="url(#og3r)"></line><line x1="52" y1="24" x2="84" y2="24" stroke="url(#og3l)"></line><line x1="136" y1="24" x2="168" y2="24" stroke="url(#og3r)"></line></g><circle cx="88" cy="18" r="1.6" style="fill: #6E2D69"></circle><circle cx="132" cy="18" r="1.6" style="fill: #6E2D69"></circle><path d="M110 1L127 18L110 35L93 18Z" stroke="#9A9DA5" stroke-width="1"></path><path d="M110 6L122 18L110 30L98 18Z" stroke-width="1.25" style="stroke: #6E2D69"></path><path transform="translate(104 12) scale(.5)" d="M12 0C13 9 15 11 24 12C15 13 13 15 12 24C11 15 9 13 0 12C9 11 11 9 12 0Z" style="fill: #6E2D69"></path></svg></div>
-<div style="max-width: 1200px; margin: 0 auto; padding: 100px 32px">
-<div style="background: #F7F5F3; border: 1px solid rgba(110,45,105,.35); outline: 1px solid rgba(142,145,153,.5); outline-offset: -12px; padding: 72px 56px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 56px">
-<img src="assets/logo-full.png" alt="Deaux Photography logo — Your Story. Our Lens." style="width: 280px; height: 363px">
+<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 100px 32px">
+<div class="contact" style="background: #F7F5F3; border: 1px solid rgba(110,45,105,.35); outline: 1px solid rgba(142,145,153,.5); outline-offset: -12px; padding: 72px 56px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 56px">
+<img src="assets/logo-full.png" alt="Deaux Photography logo — Your Story. Our Lens." class="clogo" style="width: 280px; height: 363px">
 <div style="flex: 0 1 460px; display: flex; flex-direction: column; gap: 22px">
 <p class="lbl" style="margin: 0; color: #5A5D66">Accommodations always welcome</p>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 56px; line-height: 1.05">Let's tell your story.</h2>
+<h2 class="h2" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 56px; line-height: 1.05">Let's tell your story.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4E4A5A">Share a little about your session or event and we'll be in touch to plan the details.</p>
 <a href="tel:+13463318068" style="display: flex; align-items: center; gap: 16px; text-decoration: none; color: #2A2438; font-size: 19px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.5" style="stroke: #6E2D69"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M11 18h2"></path></svg>(346) 331-8068</a>
 <a href="mailto:deauxphotography@gmail.com" style="display: flex; align-items: center; gap: 16px; text-decoration: none; color: #2A2438; font-size: 19px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.5" style="stroke: #6E2D69"><rect x="2" y="5" width="20" height="14" rx="1.5"></rect><path d="M2.5 6l9.5 7 9.5-7"></path></svg>deauxphotography@gmail.com</a>
