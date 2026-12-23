@@ -39,9 +39,13 @@ a{color:#6E2D69}a:hover{color:#4F1F4B}
 .pcol{display:contents!important}
 .pcol>*{aspect-ratio:4/5!important;width:100%!important}
 .aboutpic{max-width:300px;margin:0 auto}
-.contact{padding:48px 32px!important;gap:28px!important}
-.contact>div:last-child{align-items:center;text-align:center}
-.contact a:not(.btn){font-size:15px!important;gap:10px!important}
+.contact{padding:44px 24px!important;gap:28px!important;outline-offset:-8px!important}
+.contact>div:last-child{align-items:center;text-align:center;gap:18px!important}
+.contact a:not(.btn){font-size:15px!important;gap:12px!important;width:268px;justify-content:flex-start;text-align:left}
+.clabel{font-size:11px!important;letter-spacing:.16em!important}
+.cbtn{width:100%;padding-top:10px!important}
+.cbtn .btn{display:block;text-align:center}
+.foot{flex-direction:column;justify-content:center!important;text-align:center;gap:10px!important}
 .clogo{width:200px!important;height:259px!important}
 }
 </style>
@@ -231,19 +235,19 @@ a{color:#6E2D69}a:hover{color:#4F1F4B}
 <div class="contact" style="background: #F7F5F3; border: 1px solid rgba(110,45,105,.35); outline: 1px solid rgba(142,145,153,.5); outline-offset: -12px; padding: 72px 56px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 56px">
 <img src="assets/logo-full.png" alt="Deaux Photography logo — Your Story. Our Lens." class="clogo" style="width: 280px; height: 363px">
 <div style="flex: 0 1 460px; display: flex; flex-direction: column; gap: 22px">
-<p class="lbl" style="margin: 0; color: #5A5D66">Accommodations always welcome</p>
+<p class="lbl clabel" style="margin: 0; color: #5A5D66">Accommodations always welcome</p>
 <h2 class="h2" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 56px; line-height: 1.05">Let's tell your story.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4E4A5A">Share a little about your session or event and we'll be in touch to plan the details.</p>
 <a href="tel:+13463318068" style="display: flex; align-items: center; gap: 16px; text-decoration: none; color: #2A2438; font-size: 19px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.5" style="stroke: #6E2D69"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M11 18h2"></path></svg>(346) 331-8068</a>
 <a href="mailto:deauxphotography@gmail.com" style="display: flex; align-items: center; gap: 16px; text-decoration: none; color: #2A2438; font-size: 19px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.5" style="stroke: #6E2D69"><rect x="2" y="5" width="20" height="14" rx="1.5"></rect><path d="M2.5 6l9.5 7 9.5-7"></path></svg>deauxphotography@gmail.com</a>
-<div style="padding-top: 8px"><a class="btn" href="mailto:deauxphotography@gmail.com">Start an enquiry</a></div>
+<div class="cbtn" style="padding-top: 8px"><a class="btn" href="mailto:deauxphotography@gmail.com">Start an enquiry</a></div>
 </div>
 </div>
 </div>
 </section>
 
 <footer style="border-top: 1px solid rgba(110,45,105,.25)">
-<div style="max-width: 1200px; margin: 0 auto; padding: 30px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div class="foot" style="max-width: 1200px; margin: 0 auto; padding: 30px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <span style="display: flex; align-items: center; gap: 12px"><img src="assets/logo-monogram.png" alt="" style="width: 32px; height: 32px"><span class="lbl" style="font-size: 12px; color: #5A5566">© Deaux Photography</span></span>
 <span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #6E2D69">Your Story. Our Lens.</span>
 <span class="lbl" style="font-size: 12px; color: #5A5566">Instagram · Facebook</span>
